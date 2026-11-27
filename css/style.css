@@ -28,3 +28,16 @@ html {
   object-fit: cover;
 }
 
+/* Fascia orizzontale 3:1 per mostrare i bassi per intero su sfondo bianco;
+   selettore di attributo *= per ritagliare i margini vuoti dei PNG DarkRay */
+.bass-img {
+  display: block;
+  aspect-ratio: 3 / 1;
+  object-fit: contain;
+}
+
+.bass-img[src*="darkray-"] {
+  object-fit: cover;
+}
+
+
