@@ -17,5 +17,7 @@ Progetto personale sviluppato con **Bootstrap 5** per consolidare Grid System (`
      - **Testate e Casse**: Darkglass Alpha·Omega 500, Ampeg Micro-VR Head, Darkglass DG410N, Ampeg SVT-210AV.
      - **Pedaliera & Wireless**: Darkglass Anagram, Eventide H9 Gen 2, BOSS XS-1 Poly Shifter, Line 6 Relay G30.
    - Barra riepilogativa della catena del segnale con `.col-auto` e `.col` per dimostrare la ripartizione automatica dello spazio in base al contenuto.
-4. **Step 4 — Tech Rider (Accordion), Form Booking e Footer**:
-   - Componenti interattivi Bootstrap (Accordion per scheda tecnica da palco, Form contatti/booking e Footer).
+4. **Step 4 — Tech Rider (Accordion), Form Booking, Modal e Footer** *(completato)*:
+   - Sezione `#tech-rider` con `.alert`, `.accordion` a tre pannelli dedicati a stack Club/Piazza, linea diretta FOH e alimentazione/wireless, più `.modal` con la tabella Input Patch per il fonico.
+   - Sezione `#booking` centrata (`row justify-content-center` → `col-12 col-lg-8`) con controlli `.form-control`, `.form-select`, `.form-check` e `.modal` di conferma dimostrativa.
+   - `<footer>` responsive con utility Flexbox (`flex-column flex-md-row`, `justify-content-between`).
