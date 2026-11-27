@@ -58,11 +58,11 @@
   <!-- Contenuto principale: gerarchia rigorosa container > row > col senza alterarne i margini -->
   <main id="contenuto">
 
-    <!-- Sezione 1: Il Progetto Live (griglia asimmetrica + nidificazione 2x2) -->
+    <!-- Sezione 1: Il Progetto Live (BONUS: row-cols-1 sulla riga esterna e text-white centralizzato sulla griglia KPI) -->
     <section id="progetto" class="py-5">
       <div class="container">
-        <div class="row g-4 align-items-center">
-          <div class="col-12 col-lg-7">
+        <div class="row row-cols-1 g-4 align-items-center">
+          <div class="col col-lg-7">
             <span class="text-uppercase fw-bold text-warning-emphasis small">Il Progetto</span>
             <h2 class="fw-bold mt-1 mb-3">Un suono costruito per il palco, dal club acustico alla piazza</h2>
             <p class="text-secondary mb-3">
@@ -77,30 +77,30 @@
             </p>
           </div>
 
-          <!-- Colonna destra con griglia nidificata (row dentro col) per i numeri chiave -->
-          <div class="col-12 col-lg-5">
-            <div class="row row-cols-2 g-3 text-center">
+          <!-- Colonna destra con griglia nidificata: text-white centralizzato sulla row, text-dark solo sui box chiari -->
+          <div class="col col-lg-5">
+            <div class="row row-cols-2 g-3 text-center text-white">
               <div class="col">
-                <div class="p-4 bg-dark text-white rounded-3 h-100">
+                <div class="p-4 bg-dark rounded-3 h-100">
                   <p class="display-6 fw-bold text-warning mb-1">4</p>
                   <p class="small text-white-50 mb-0">Musicisti sul palco</p>
                 </div>
               </div>
               <div class="col">
-                <div class="p-4 bg-dark text-white rounded-3 h-100">
+                <div class="p-4 bg-dark rounded-3 h-100">
                   <p class="display-6 fw-bold text-warning mb-1">120'</p>
                   <p class="small text-white-50 mb-0">Live set energico</p>
                 </div>
               </div>
               <div class="col">
-                <div class="p-4 bg-light border rounded-3 h-100">
-                  <p class="display-6 fw-bold text-dark mb-1">4 &amp; 5</p>
+                <div class="p-4 bg-light text-dark border rounded-3 h-100">
+                  <p class="display-6 fw-bold mb-1">4 &amp; 5</p>
                   <p class="small text-secondary mb-0">Corde in scaletta</p>
                 </div>
               </div>
               <div class="col">
-                <div class="p-4 bg-light border rounded-3 h-100">
-                  <p class="display-6 fw-bold text-dark mb-1">100%</p>
+                <div class="p-4 bg-light text-dark border rounded-3 h-100">
+                  <p class="display-6 fw-bold mb-1">100%</p>
                   <p class="small text-secondary mb-0">Suonato dal vivo</p>
                 </div>
               </div>
@@ -457,16 +457,16 @@
           </div>
         </div>
 
-        <!-- Barra riepilogativa catena del segnale: usa .col-auto + .col per adattarsi al contenuto -->
+        <!-- Barra riepilogativa catena del segnale: text-white ereditato dal contenitore senza ripeterlo su <strong> -->
         <div class="p-4 bg-dark text-white rounded-3">
           <div class="row g-3 align-items-center">
             <div class="col-auto">
               <span class="badge text-bg-warning fs-6">D.I. READY</span>
             </div>
             <div class="col">
-              <p class="mb-0 small text-white-50">
-                <strong class="text-white">Catena del segnale live:</strong> Line 6 Relay G30 &rarr; BOSS XS-1 &rarr;
-                Darkglass Anagram &amp; Eventide H9 Gen 2 &rarr; Uscita XLR D.I. al FOH + Rig Darkglass o Ampeg sul palco.
+              <p class="mb-0 small">
+                <strong>Catena del segnale live:</strong>
+                <span class="text-white-50">Line 6 Relay G30 &rarr; BOSS XS-1 &rarr; Darkglass Anagram &amp; Eventide H9 Gen 2 &rarr; Uscita XLR D.I. al FOH + Rig Darkglass o Ampeg sul palco.</span>
               </p>
             </div>
             <div class="col-12 col-md-auto">
@@ -477,12 +477,12 @@
       </div>
     </section>
 
-    <!-- Sezione 4: Tech Rider interattivo con Alert, Accordion e Modal -->
+    <!-- Sezione 4: Tech Rider interattivo (BONUS: row-cols-1 sulla riga per evitare ripetizioni col-12) -->
     <section id="tech-rider" class="py-5 bg-light">
       <div class="container">
-        <div class="row g-4 align-items-start">
+        <div class="row row-cols-1 g-4 align-items-start">
           <!-- Colonna sinistra: sintesi per service audio + apertura Modal Channel List -->
-          <div class="col-12 col-lg-5">
+          <div class="col col-lg-5">
             <span class="text-uppercase fw-bold text-warning-emphasis small">Per Service &amp; Locali</span>
             <h2 class="fw-bold mt-1 mb-3">Tech Rider &amp; Setup da Palco</h2>
             <p class="text-secondary mb-3">
@@ -501,7 +501,7 @@
           </div>
 
           <!-- Colonna destra: componente Accordion interattivo di Bootstrap -->
-          <div class="col-12 col-lg-7">
+          <div class="col col-lg-7">
             <div class="accordion shadow-sm" id="riderAccordion">
               <div class="accordion-item">
                 <h3 class="accordion-header" id="headingOne">
@@ -561,11 +561,11 @@
       </div>
     </section>
 
-    <!-- Sezione 5: Form Contatti & Richiesta Booking -->
+    <!-- Sezione 5: Form Contatti & Richiesta Booking (BONUS: row-cols-1 row-cols-md-2 sui campi del form) -->
     <section id="booking" class="py-5">
       <div class="container">
-        <div class="row justify-content-center">
-          <div class="col-12 col-lg-8">
+        <div class="row row-cols-1 justify-content-center">
+          <div class="col col-lg-8">
             <div class="text-center mb-4">
               <span class="text-uppercase fw-bold text-warning-emphasis small">Contatti</span>
               <h2 class="fw-bold mt-1 mb-2">Richiedi Disponibilità per un Live</h2>
@@ -575,18 +575,18 @@
             </div>
 
             <form class="p-4 p-md-5 bg-white border rounded-3 shadow-sm">
-              <div class="row g-3">
-                <div class="col-12 col-md-6">
+              <div class="row row-cols-1 row-cols-md-2 g-3">
+                <div class="col">
                   <label for="bookingName" class="form-label fw-semibold">Nome o Locale / Ente</label>
                   <input type="text" class="form-control" id="bookingName" placeholder="Es. Circolo Musicale Ortigia">
                 </div>
 
-                <div class="col-12 col-md-6">
+                <div class="col">
                   <label for="bookingEmail" class="form-label fw-semibold">Email di riferimento</label>
                   <input type="email" class="form-control" id="bookingEmail" placeholder="nome@esempio.it">
                 </div>
 
-                <div class="col-12 col-md-6">
+                <div class="col">
                   <label for="bookingProvince" class="form-label fw-semibold">Provincia in Sicilia</label>
                   <select class="form-select" id="bookingProvince">
                     <option value="SR" selected>Siracusa (SR)</option>
@@ -601,7 +601,7 @@
                   </select>
                 </div>
 
-                <div class="col-12 col-md-6">
+                <div class="col">
                   <label for="bookingType" class="form-label fw-semibold">Tipologia di evento</label>
                   <select class="form-select" id="bookingType">
                     <option value="club" selected>Live Club / Pub</option>
@@ -611,13 +611,14 @@
                   </select>
                 </div>
 
-                <div class="col-12">
+                <!-- Eccezioni a tutta larghezza anche su tablet/desktop (col-md-12 sovrascrive row-cols-md-2) -->
+                <div class="col-12 col-md-12">
                   <label for="bookingMessage" class="form-label fw-semibold">Data indicativa e dettagli del palco</label>
                   <textarea class="form-control" id="bookingMessage" rows="3"
                     placeholder="Indica periodo, location (al chiuso o all'aperto) ed eventuale service audio presente..."></textarea>
                 </div>
 
-                <div class="col-12">
+                <div class="col-12 col-md-12">
                   <div class="form-check">
                     <input class="form-check-input" type="checkbox" id="paCheck">
                     <label class="form-check-label text-secondary" for="paCheck">
@@ -626,7 +627,7 @@
                   </div>
                 </div>
 
-                <div class="col-12 pt-2">
+                <div class="col-12 col-md-12 pt-2">
                   <button type="button" class="btn btn-warning btn-lg w-100 fw-semibold" data-bs-toggle="modal"
                     data-bs-target="#bookingModal">
                     Invia richiesta disponibilità

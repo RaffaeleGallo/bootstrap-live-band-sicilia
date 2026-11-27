@@ -21,3 +21,6 @@ Progetto personale sviluppato con **Bootstrap 5** per consolidare Grid System (`
    - Sezione `#tech-rider` con `.alert`, `.accordion` a tre pannelli dedicati a stack Club/Piazza, linea diretta FOH e alimentazione/wireless, più `.modal` con la tabella Input Patch per il fonico.
    - Sezione `#booking` centrata (`row justify-content-center` → `col-12 col-lg-8`) con controlli `.form-control`, `.form-select`, `.form-check` e `.modal` di conferma dimostrativa.
    - `<footer>` responsive con utility Flexbox (`flex-column flex-md-row`, `justify-content-between`).
+5. **Step 5 (Bonus) — Centralizzazione di `text-white` e `row-cols-*` su tutte le sezioni** *(completato)*:
+   - **Centralizzazione `text-white`**: definita sui contenitori padre (`<header>`, griglia KPI in `#progetto`, barra `D.I. READY` e `<footer>`), eliminando le ripetizioni sui singoli box scuri/elementi figli e usando `text-dark` solo sulle eccezioni con `bg-light`.
+   - **Semplificazione con `row-cols-*`**: esteso `row-cols-*` anche alle righe di `#progetto`, `#tech-rider` e alla griglia dei campi del form `#booking` (`row row-cols-1 row-cols-md-2 g-3` con `.col` per i 4 campi affiancati e `col-12 col-md-12` per le eccezioni a tutta larghezza).
