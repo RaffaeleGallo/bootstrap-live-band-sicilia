@@ -1,0 +1,23 @@
+/* Variabili globali in :root per personalizzare i colori del progetto
+   senza alterare la griglia (.container, .row, .col) di Bootstrap */
+:root {
+  --stage-dark: #121620;
+  --stage-slate: #222a3a;
+  --stage-amber: #f59e0b;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Hero scura ispirata alle luci da palco:
+   - rem: relativo al font-size radice (html, 16px) -> spaziatura costante e prevedibile
+   - em: relativo al font-size dell'elemento stesso -> scala insieme al testo */
+.hero-banner {
+  background: linear-gradient(135deg, var(--stage-dark) 0%, var(--stage-slate) 100%);
+  border-bottom: 0.25rem solid var(--stage-amber);
+}
+
+.hero-kicker {
+  letter-spacing: 0.08em;
+}

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Iblei Groove: progetto live in Sicilia e strumentazione professionale per basso elettrico di Raffaele Gallo.">
+  <title>Iblei Groove | Live Band in Sicilia & Bass Rig</title>
+
+  <!-- CSS di Bootstrap 5 via CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Foglio di stile personalizzato con variabili :root -->
+  <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+  <!-- Navbar responsive di Bootstrap: menu ad hamburger sotto 992px (lg), estesa su desktop -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top" aria-label="Navigazione principale">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">🎸 Iblei Groove</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+        aria-controls="mainNav" aria-expanded="false" aria-label="Apri o chiudi il menu di navigazione">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="#progetto">Il Progetto</a></li>
+          <li class="nav-item"><a class="nav-link" href="#date-live">Date Live</a></li>
+          <li class="nav-item"><a class="nav-link" href="#strumentazione">Bass Rig</a></li>
+          <li class="nav-item"><a class="nav-link" href="#tech-rider">Tech Rider</a></li>
+          <li class="nav-item"><a class="nav-link" href="#booking">Booking</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero section: testo centrato su mobile, allineato a sinistra da lg in su -->
+  <header class="hero-banner text-white py-5">
+    <div class="container">
+      <div class="py-3 py-lg-4 text-center text-lg-start">
+        <span class="badge rounded-pill text-bg-warning mb-3 hero-kicker">LIVE MUSIC · SICILIA SUD-ORIENTALE</span>
+        <h1 class="display-5 fw-bold mb-3">Groove dal vivo tra piazze barocche e club sul mare</h1>
+        <p class="lead text-white-50 mb-4">
+          Funk, rock e contaminazioni mediterranee in tour tra Siracusa, Noto, Palazzolo Acreide e Marzamemi,
+          con un setup di bassi elettrici pensato per ogni palco.
+        </p>
+        <!-- Utility Flexbox responsive: bottoni in colonna su smartphone stretti, affiancati da sm (576px) in su -->
+        <div class="d-flex flex-column flex-sm-row justify-content-center justify-content-lg-start gap-3">
+          <a href="#date-live" class="btn btn-warning btn-lg fw-semibold">Prossime date live</a>
+          <a href="#strumentazione" class="btn btn-outline-light btn-lg">Scopri la strumentazione</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Contenuto principale: le sezioni a griglia verranno aggiunte negli step successivi -->
+  <main id="contenuto">
+  </main>
+
+  <!-- Bundle JS di Bootstrap 5 (necessario per menu hamburger, accordion e modal) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
