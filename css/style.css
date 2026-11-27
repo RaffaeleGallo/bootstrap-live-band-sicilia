@@ -40,4 +40,12 @@ html {
   object-fit: cover;
 }
 
+/* Riquadro uniforme 4:3 per testate, casse e pedali senza tagliare manopole o profili */
+.gear-img {
+  display: block;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+}
+
+
 
