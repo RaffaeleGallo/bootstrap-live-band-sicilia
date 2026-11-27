@@ -8,8 +8,9 @@ Progetto personale sviluppato con **Bootstrap 5** per consolidare Grid System (`
    - Inizializzazione repository con `.gitignore`, importazione CDN CSS e JS Bundle di Bootstrap 5.3.8.
    - Variabili `:root` in `css/style.css` e uso di `rem` (spaziatura bordo hero) ed `em` (spaziatura lettere del badge).
    - Componente `navbar-expand-lg` con menu hamburger funzionante su mobile e sezione Hero con utility Flexbox responsive (`flex-column flex-sm-row`, `text-center text-lg-start`).
-2. **Step 2 — Il Progetto & Griglia Date Live in Sicilia**:
-   - Sezione presentazione in griglia asimmetrica + card degli eventi live nel Sud-Est siciliano con `row-cols-*` e badge.
+2. **Step 2 — Il Progetto & Griglia Date Live in Sicilia** *(completato)*:
+   - Sezione `#progetto` con griglia asimmetrica (`col-12 col-lg-7` + `col-12 col-lg-5`) e **nidificazione** (`row row-cols-2 g-3` interna per i 4 riquadri riepilogativi).
+   - Sezione `#date-live` con `row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4`, componenti `.card h-100`, `.badge` posizionati in assoluto (`position-absolute top-0 end-0 m-3`) e pulsanti allineati sul fondo con Flexbox (`d-flex flex-column` + `mt-auto`).
 3. **Step 3 — Catalogo Strumentazione (Bass Rig)**:
    - Griglia responsive a 4 colonne (`1 -> 2 -> 4`) dedicata ai bassi elettrici utilizzati dal vivo.
 4. **Step 4 — Tech Rider (Accordion), Form Booking e Footer**:

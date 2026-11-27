@@ -21,3 +21,10 @@ html {
 .hero-kicker {
   letter-spacing: 0.08em;
 }
+
+/* Mantiene proporzioni uniformi per le foto delle location nelle card Bootstrap */
+.venue-img {
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+

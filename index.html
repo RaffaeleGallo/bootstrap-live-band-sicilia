@@ -55,8 +55,131 @@
     </div>
   </header>
 
-  <!-- Contenuto principale: le sezioni a griglia verranno aggiunte negli step successivi -->
+  <!-- Contenuto principale: gerarchia rigorosa container > row > col senza alterarne i margini -->
   <main id="contenuto">
+
+    <!-- Sezione 1: Il Progetto Live (griglia asimmetrica + nidificazione 2x2) -->
+    <section id="progetto" class="py-5">
+      <div class="container">
+        <div class="row g-4 align-items-center">
+          <div class="col-12 col-lg-7">
+            <span class="text-uppercase fw-bold text-warning-emphasis small">Il Progetto</span>
+            <h2 class="fw-bold mt-1 mb-3">Un suono costruito per il palco, dal club acustico alla piazza</h2>
+            <p class="text-secondary mb-3">
+              <strong>Iblei Groove</strong> nasce nella Sicilia sud-orientale per portare nei live club, nei festival
+              estivi e nelle rassegne culturali un repertorio ad alto impatto ritmico tra funk moderno, rock d'autore e
+              groove contemporaneo.
+            </p>
+            <p class="text-secondary mb-0">
+              Al centro della sezione ritmica c'è una cura sartoriale per il suono del basso elettrico: scelta dello
+              strumento a 4 o 5 corde in base alla scaletta, gestione dinamica tra pulito e saturazione e linea diretta
+              pronta per qualsiasi impianto FOH.
+            </p>
+          </div>
+
+          <!-- Colonna destra con griglia nidificata (row dentro col) per i numeri chiave -->
+          <div class="col-12 col-lg-5">
+            <div class="row row-cols-2 g-3 text-center">
+              <div class="col">
+                <div class="p-4 bg-dark text-white rounded-3 h-100">
+                  <p class="display-6 fw-bold text-warning mb-1">4</p>
+                  <p class="small text-white-50 mb-0">Musicisti sul palco</p>
+                </div>
+              </div>
+              <div class="col">
+                <div class="p-4 bg-dark text-white rounded-3 h-100">
+                  <p class="display-6 fw-bold text-warning mb-1">120'</p>
+                  <p class="small text-white-50 mb-0">Live set energico</p>
+                </div>
+              </div>
+              <div class="col">
+                <div class="p-4 bg-light border rounded-3 h-100">
+                  <p class="display-6 fw-bold text-dark mb-1">4 &amp; 5</p>
+                  <p class="small text-secondary mb-0">Corde in scaletta</p>
+                </div>
+              </div>
+              <div class="col">
+                <div class="p-4 bg-light border rounded-3 h-100">
+                  <p class="display-6 fw-bold text-dark mb-1">100%</p>
+                  <p class="small text-secondary mb-0">Suonato dal vivo</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sezione 2: Prossime Date Live in Sicilia (card responsive con row-cols-*) -->
+    <section id="date-live" class="py-5 bg-light">
+      <div class="container">
+        <div class="text-center mb-5">
+          <span class="text-uppercase fw-bold text-warning-emphasis small">Tour Estivo</span>
+          <h2 class="fw-bold mt-1 mb-2">Prossime Date Live in Sicilia</h2>
+          <p class="text-secondary mb-0">Tre tappe tra centri storici barocchi e borghi marinari del Sud-Est.</p>
+        </div>
+
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+          <!-- Tappa 1: Siracusa / Ortigia -->
+          <div class="col">
+            <article class="card h-100 border-0 shadow-sm">
+              <div class="position-relative">
+                <img src="img/siracusa-ortigia.webp" class="card-img-top venue-img"
+                  alt="Dettaglio architettonico barocco nel cuore di Ortigia a Siracusa">
+                <span class="badge text-bg-warning position-absolute top-0 end-0 m-3">Ingresso libero</span>
+              </div>
+              <div class="card-body d-flex flex-column">
+                <p class="text-primary fw-semibold small mb-1">Sabato 12 Luglio · Ore 22:00</p>
+                <h3 class="h5 card-title fw-bold">Ortigia Sound Night — Siracusa</h3>
+                <p class="card-text text-secondary">
+                  Set elettrico in due tempi tra standard funk-rock e arrangiamenti originali nel centro storico di Ortigia.
+                </p>
+                <a href="#booking" class="btn btn-outline-dark mt-auto">Info serata</a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Tappa 2: Noto -->
+          <div class="col">
+            <article class="card h-100 border-0 shadow-sm">
+              <div class="position-relative">
+                <img src="img/noto-live.webp" class="card-img-top venue-img"
+                  alt="Veduta scenografica del centro storico barocco di Noto">
+                <span class="badge text-bg-dark position-absolute top-0 end-0 m-3">Rassegna estiva</span>
+              </div>
+              <div class="card-body d-flex flex-column">
+                <p class="text-primary fw-semibold small mb-1">Venerdì 25 Luglio · Ore 21:30</p>
+                <h3 class="h5 card-title fw-bold">Note sotto il Barocco — Noto</h3>
+                <p class="card-text text-secondary">
+                  Concerto serale all'aperto con sonorità calde, dinamiche curate e scaletta pensata per le piazze del Val di Noto.
+                </p>
+                <a href="#booking" class="btn btn-outline-dark mt-auto">Info serata</a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Tappa 3: Marzamemi -->
+          <div class="col">
+            <article class="card h-100 border-0 shadow-sm">
+              <div class="position-relative">
+                <img src="img/marzamemi-live.webp" class="card-img-top venue-img"
+                  alt="Scorcio sul mare del borgo marinaro di Marzamemi">
+                <span class="badge text-bg-success position-absolute top-0 end-0 m-3">Live sul mare</span>
+              </div>
+              <div class="card-body d-flex flex-column">
+                <p class="text-primary fw-semibold small mb-1">Domenica 10 Agosto · Ore 22:30</p>
+                <h3 class="h5 card-title fw-bold">Groove al Porto — Marzamemi</h3>
+                <p class="card-text text-secondary">
+                  Ritmi serrati, basso a 5 corde e atmosfere mediterranee a due passi dal mare nella notte di San Lorenzo.
+                </p>
+                <a href="#booking" class="btn btn-outline-dark mt-auto">Info serata</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
   </main>
 
   <!-- Bundle JS di Bootstrap 5 (necessario per menu hamburger, accordion e modal) -->
