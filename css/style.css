@@ -47,5 +47,22 @@ html {
   object-fit: contain;
 }
 
+/* Navbar fissa solo quando il menu è esteso: su mobile non copre le sezioni. */
+@media (min-width: 992px) {
+  .site-nav {
+    position: sticky;
+    top: 0;
+    z-index: 1020;
+  }
 
+  html {
+    scroll-padding-top: 5rem;
+  }
+}
 
+/* Rispetta la preferenza di chi disattiva le animazioni. */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
